@@ -1,0 +1,1 @@
+Place approved, locally owned website photographs in this folder. See the main README.md for instructions on switching the image URLs to local paths.
